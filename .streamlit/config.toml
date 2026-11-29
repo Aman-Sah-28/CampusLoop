@@ -1,0 +1,11 @@
+# Visual theme for CampusLoop. Safe to commit (contains no secrets).
+[theme]
+base = "light"
+primaryColor = "#0e9aa7"
+backgroundColor = "#f4f6fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#18233a"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
